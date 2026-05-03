@@ -17,6 +17,6 @@
     "koa-bodyparser": "^4.3.0",
     "koa-static": "^5.0.0",
     "native-dns": "^0.7.0",
-    "uuid": "^8.1.0"
+    "uuid": "^14.0.0"
   }
 }
